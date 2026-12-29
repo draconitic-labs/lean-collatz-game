@@ -1,0 +1,5 @@
+.lake/
+*.bits
+sweep
+scan
+audit

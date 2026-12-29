@@ -1,0 +1,5 @@
+name = "three_game"
+defaultTargets = ["Game"]
+
+[[lean_lib]]
+name = "Game"
